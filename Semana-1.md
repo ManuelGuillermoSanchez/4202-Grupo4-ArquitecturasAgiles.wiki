@@ -1,4 +1,4 @@
-### Backlog de arquitectura - ASR's o historias de arquitectura
+# Backlog de arquitectura - ASR's o historias de arquitectura
 
 Atributo de calidad | ASR's  | Responsable
 -- | -- | --
