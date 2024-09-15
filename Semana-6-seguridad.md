@@ -1,6 +1,6 @@
 # ASR's o historias de arquitectura (Seguridad)
 
-ID | Atributo de calidad | Subatributo | ASR's
+ID | Atributo de calidad | Sub Atributo | ASR's
 -- | -- | -- | --
 1 | Seguridad | Confidencialidad | `Como` usuario, `cuando` realizo una llamada telefónica para reportar un incidente `dado que` el sistema opera en condición normal `quiero` que la información personal y del incidente que estoy reportando esté protegida durante la transmisión `para` garantizar que solo las personas autorizadas puedan acceder a mis datos. `Esto debe suceder` el 100% de las veces cuando la información es transmitida por los canales del sistema de atención al cliente.
 2 | Seguridad | Integridad | `Como` usuario, `cuando` un incidente es registrado en el sistema por un agente `dado que` el sistema opera en condición normal `quiero` que el incidente almacenado no pueda ser alterado por agentes sin autorización `para` garantizar la integridad de los datos y evitar fraudes o manipulaciones indebidas. `Esto debe suceder` el 100% de las veces que un incidente es registrado en la base de datos.
